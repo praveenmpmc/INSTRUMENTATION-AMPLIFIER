@@ -21,19 +21,16 @@ Vo = RF/R1[1+ 2R’/R][V2-V1]
 
 # CIRCUIT DIAGRAM :
 <img width="1006" height="688" alt="image" src="https://github.com/user-attachments/assets/2e2a1028-ab0b-48d9-b679-362c29486953" />
+<img width="1080" height="1288" alt="image" src="https://github.com/user-attachments/assets/f02da145-473d-4c74-9c50-a927e2d9e6fc" />
 
-# TABULATION:
-| S.No | V1 (Volts) | V2 (Volts) | Vo = (Rf/R1)[1 + (2R’/R)] (V2 − V1) (Theoretical) | Vo (Practical) |
-|------|------------|------------|---------------------------------------------------|----------------|
-| 1    |            |            |                                                   |                |
-| 2    |            |            |                                                   |                |
-| 3    |            |            |                                                   |                |
+
 # MODEL GRAPH:
 
 <img width="678" height="334" alt="image" src="https://github.com/user-attachments/assets/137f0429-9132-4da7-8832-c19c000f1db8" />
 
 # PRACTICAL GRAPH:
 PASTE UR GRAPH HERE.
+<img width="1183" height="1600" alt="image" src="https://github.com/user-attachments/assets/8fecd08c-f4a2-4fc6-aa52-18c3a77afb7b" />
 
 # PROCEDURE:
 
